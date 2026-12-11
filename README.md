@@ -1,76 +1,75 @@
-# Pizza Sales Analysis
+# Pizza Place Sales Analysis
 
-A data analysis project exploring restaurant sales performance, customer ordering patterns, and product performance using Python.
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-analysis-150458?logo=pandas&logoColor=white)
 
-## Project Overview
+A year of sales from a pizza restaurant (2015): **21,350 orders, 48,620 order lines and 49,574 pizzas**, joined from four tables to answer a manager's questions: *when are we busiest, what sells, what earns the most, and what should we change?*
 
-This project analyses pizza sales data by combining four datasets:
+**Notebook:** [`notebooks/pizza_sales_analysis.ipynb`](notebooks/pizza_sales_analysis.ipynb)
 
-- Orders
-- Order Details
-- Pizzas
-- Pizza Types
+## Key results
 
-The datasets are joined to create a consolidated dataset for exploratory data analysis.
-
-## Key Questions
-
-- What is the total revenue generated?
-- How many pizzas were sold and how many orders were placed?
-- Which hours and days have the highest sales?
-- Which months generate the most revenue?
-- Which pizzas and sizes are most popular?
-- Which pizza categories contribute the most revenue?
-- How do pizza prices and quantities relate?
-
-## Tools and Technologies
-
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Google Colab
-
-## Key Findings
-
-The notebook reports the following results:
-
-| Metric | Result |
+| Metric | Value |
 |---|---:|
-| Total revenue | 817,860.05 |
+| Total revenue | **$817,860** |
+| Orders | 21,350 |
 | Pizzas sold | 49,574 |
-| Total orders | 21,350 |
-| Pizza types | 32 |
-| Average listed pizza price | 16.49 |
+| Average order value | **$38.31** |
+| Pizza types on the menu | 32 |
 
-Additional findings reported in the notebook:
+## Findings
 
-- Sales revenue peaks around lunchtime.
-- Friday has the highest sales by day.
-- July has the highest monthly sales.
-- Large (L) is the most popular pizza size.
-- The Classic category generates the highest revenue.
+**1. Two daily rush hours.** Orders peak at lunch (12:00–13:59) and in the early evening (17:00–18:59). These four hours account for **45% of all orders**.
 
-These findings should be interpreted within the dataset's scope. The figures and conclusions have not yet been independently revalidated by rerunning the notebook in this review.
+![Sales by hour](figures/01_sales_by_hour.png)
 
-## Analysis Process
+**2. Friday is the best day, Sunday the weakest.** Friday brings in $136,074 and Sunday $99,204. Monthly revenue is steady, ranging only from $64,028 (October) to $72,558 (July), so there is no strong seasonality.
 
-1. Load and inspect the datasets.
-2. Check data structure and missing values.
-3. Join the four datasets.
-4. Create revenue and time-based features.
-5. Perform exploratory data analysis.
-6. Visualise sales trends and product performance.
-7. Summarise findings and business recommendations.
+![Weekday and month](figures/02_weekday_and_month.png)
 
-## Repository Contents
+**3. Chicken pizzas earn the most, and Large is the main size.** The Thai Chicken, Barbecue Chicken and California Chicken pizzas are the top three by revenue. The Classic Deluxe sells the most units. Large pizzas bring in **46%** of revenue, while XL and XXL together bring in only **1.8%**.
 
-- `Task 3 (1).ipynb` — Main analysis notebook.
-- `README.md` — Project documentation.
+![Products and categories](figures/03_products_and_categories.png)
 
-The original CSV datasets are not currently included in this repository. They will need to be added or linked before the analysis can be reproduced independently.
+**4. Lunch orders are the largest regular orders**, at about $43–44 against a $38 average, which suggests group or office orders.
 
-## Project Purpose
+## Recommendations
 
-The project demonstrates practical skills in data preparation, exploratory data analysis, data visualisation, and communicating findings that can support business decisions.
+- **Staff and prepare for the two peaks** (12–2 pm and 5–7 pm).
+- **Use quiet capacity:** Sunday and mid-afternoon (3–4 pm) promotions.
+- **Simplify the menu edges:** review XXL and the lowest sellers (for example the Brie Carre, 490 pizzas a year), after checking cost and margin data, which this dataset does not include.
+- **Lift the average order** with combos at peak times.
+
+## Method
+
+1. **Load and validate** the four tables: required columns, unique keys, no duplicates, no missing values, positive quantities and prices.
+2. **Join** order lines to pizzas, pizza types and orders, with many-to-one checks so no row is duplicated or lost.
+3. **Build features:** revenue = price × quantity, plus hour, weekday and month.
+4. **Analyse** volume and revenue by time, product, category and size, and **average order value calculated per order** rather than per line.
+5. **Summarise** findings and recommendations, generated from the results so the text always matches the numbers.
+
+## Run it
+
+```bash
+pip install -r requirements.txt
+# download the dataset into data/ (see data/README.md)
+jupyter notebook notebooks/pizza_sales_analysis.ipynb
+```
+
+## Repository structure
+
+```
+notebooks/pizza_sales_analysis.ipynb   analysis with outputs
+data/                                  data dictionary and download instructions
+figures/                               charts used above
+archive/                               original Colab notebook (first version)
+```
+
+## Limitations
+
+The dataset has list prices only: no costs, discounts, customers or marketing data. So the analysis describes *what* sold and *when*, not profit or *why*.
+
+## Author
+
+**Mohamed Lamarana Jalloh**, Public Health & Data Analyst
+[Portfolio](https://jalloh-m-l-portfolio.web.app) · [LinkedIn](https://www.linkedin.com/in/jalloh-mohamed-l-97b1bb1a6/) · [Email](mailto:jallohmohamedlamarana3@gmail.com)
