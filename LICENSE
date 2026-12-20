@@ -1,21 +1,23 @@
-MIT License
+Copyright (c) 2026 Mohamed Lamarana Jalloh. All rights reserved.
 
-Copyright (c) 2026 Mohamed Lamarana Jalloh
+This repository is published for viewing only, so that its work can be
+seen and assessed (for example by employers, lecturers and reviewers).
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+You MAY:
+  - view and read the code, notebooks, figures and documents here;
+  - clone or download them only in order to view or evaluate them;
+  - link to this repository.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+You MAY NOT, without the author's prior written permission:
+  - copy, reuse or adapt any part of this work, in whole or in part,
+    in your own projects, coursework, assignments or products;
+  - submit any part of it as your own work;
+  - redistribute, publish, sell or sublicense it.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+No licence to the code or content is granted except as stated above.
+
+The dataset is not covered by this notice: the Pizza Place Sales dataset (Maven Analytics Data Playground) belongs to its publisher and stays under its own terms.
+
+For permission, contact: jallohmohamedlamarana3@gmail.com
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.

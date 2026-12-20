@@ -73,3 +73,7 @@ The dataset has list prices only: no costs, discounts, customers or marketing da
 
 **Mohamed Lamarana Jalloh**, Public Health & Data Analyst
 [Portfolio](https://jalloh-m-l-portfolio.web.app) · [LinkedIn](https://www.linkedin.com/in/jalloh-mohamed-l-97b1bb1a6/) · [Email](mailto:jallohmohamedlamarana3@gmail.com)
+
+## Copyright
+
+© 2026 Mohamed Lamarana Jalloh. **All rights reserved.** This project is public for viewing only. You may read it and link to it, but you may not copy, reuse or submit any part of it without my written permission. See [LICENSE](LICENSE). The dataset is not covered by this notice: the Pizza Place Sales dataset (Maven Analytics Data Playground) belongs to its publisher and stays under its own terms.
